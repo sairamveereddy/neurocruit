@@ -1,0 +1,29 @@
+JD-Match Architecture Diagram
+
+[Frontend]
+  |
+  | REST API
+  v
+[Backend (Express.js, Node.js)]
+  |         |         |
+  |         |         |
+  v         v         v
+[AWS Bedrock]   [PostgreSQL DB]   [Resume Storage]
+   |                |                |
+   |                |                |
+   v                v                v
+[LLM Extraction] [Resume Profiles] [PDF Files]
+
+[FAISS Indexes] (for future vector search)
+
+Data Flow:
+1. User submits job description or criteria via Frontend.
+2. Frontend sends POST to Backend.
+3. Backend uses AWS Bedrock (Claude LLM) to extract tags if needed.
+4. Backend queries PostgreSQL for matching resumes.
+5. Backend returns ranked matches to Frontend.
+6. Resume PDFs and FAISS indexes are available for download/search.
+
+---
+
+This is a textual representation. The actual PNG diagram will visually show these components and their connections.

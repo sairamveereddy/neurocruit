@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 :root {
-  --background: #030014;
-  --foreground: #E2E8F0;
+  --background: #FFFFFF;
+  --foreground: #1E293B;
   --primary: #7C3AED;
   --primary-light: #A78BFA;
   --primary-dim: #6D28D9;
@@ -11,15 +11,15 @@
   --secondary: #2EB9DF;
   --success: #22C55E;
   --error: #EF4444;
-  --surface: rgba(255, 255, 255, 0.03);
-  --surface-light: rgba(255, 255, 255, 0.05);
-  --surface-lighter: rgba(255, 255, 255, 0.08);
+  --surface: rgba(0, 0, 0, 0.02);
+  --surface-light: rgba(0, 0, 0, 0.04);
+  --surface-lighter: rgba(0, 0, 0, 0.06);
   --border: rgba(124, 58, 237, 0.12);
-  --border-subtle: rgba(255, 255, 255, 0.06);
-  --text-primary: #F8FAFC;
-  --text-secondary: #CBD5E1;
-  --text-muted: #94A3B8;
-  --text-dim: #64748B;
+  --border-subtle: rgba(0, 0, 0, 0.06);
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --text-dim: #94A3B8;
 }
 
 @theme inline {
@@ -84,11 +84,11 @@ h1, h2, h3, h4, h5, h6 {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(124, 58, 237, 0.2);
+  background: rgba(0, 0, 0, 0.15);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(124, 58, 237, 0.4);
+  background: rgba(0, 0, 0, 0.3);
 }
 
 @media (prefers-reduced-motion: reduce) {

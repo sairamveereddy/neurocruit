@@ -113,24 +113,24 @@ export default function SignupPage() {
 
   return (
     <div className="relative min-h-screen flex items-center justify-center overflow-hidden"
-      style={{ background: "linear-gradient(135deg, #0A0E1A 0%, #111827 50%, #0F172A 100%)" }}>
+      style={{ background: "#FFFFFF" }}>
 
       <div className="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-        <div className="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full opacity-20"
-          style={{ background: "radial-gradient(circle, #6366F1 0%, transparent 70%)", animation: "float 8s ease-in-out infinite" }} />
-        <div className="absolute -bottom-32 -right-32 w-[400px] h-[400px] rounded-full opacity-15"
-          style={{ background: "radial-gradient(circle, #818CF8 0%, transparent 70%)", animation: "float 10s ease-in-out infinite 2s" }} />
+        <div className="absolute -top-40 -left-40 w-[500px] h-[500px] rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(99,102,241,0.08) 0%, rgba(129,140,248,0.05) 40%, transparent 70%)", animation: "float 8s ease-in-out infinite" }} />
+        <div className="absolute -bottom-32 -right-32 w-[400px] h-[400px] rounded-full"
+          style={{ background: "radial-gradient(circle, rgba(129,140,248,0.06) 0%, rgba(99,102,241,0.05) 45%, transparent 70%)", animation: "float 10s ease-in-out infinite 2s" }} />
         <div className="absolute inset-0 opacity-[0.03]"
-          style={{ backgroundImage: "linear-gradient(rgba(99,102,241,0.3) 1px, transparent 1px), linear-gradient(90deg, rgba(99,102,241,0.3) 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
+          style={{ backgroundImage: "linear-gradient(rgba(99,102,241,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(99,102,241,0.05) 1px, transparent 1px)", backgroundSize: "60px 60px" }} />
       </div>
 
       <div className="relative z-10 w-full max-w-md mx-4" style={{ animation: "fade-in-up 0.6s ease-out forwards" }}>
         {/* Brand */}
         <div className="text-center mb-8">
           <Link href="/" className="inline-flex flex-col items-center cursor-pointer">
-            <Image src="/neurocruit-logo.png" alt="Neurocruit" width={56} height={56} className="rounded-2xl mb-4" style={{ boxShadow: "0 0 40px rgba(99,102,241,0.3)" }} />
-            <h1 className="text-2xl font-bold text-white tracking-tight">
-              Neuro<span style={{ color: "#818CF8" }}>cruit</span>
+            <Image src="/neurocruit-logo.png" alt="Neurocruit" width={56} height={56} className="rounded-2xl mb-4" style={{ boxShadow: "0 0 40px rgba(99,102,241,0.15)" }} />
+            <h1 className="text-2xl font-bold tracking-tight" style={{ color: "#0F172A" }}>
+              Neuro<span style={{ color: "#6366F1" }}>cruit</span>
             </h1>
           </Link>
           <p className="text-sm mt-1" style={{ color: "#94A3B8" }}>AI-Powered Talent Intelligence</p>
@@ -138,24 +138,25 @@ export default function SignupPage() {
 
         {/* Card */}
         <div className="rounded-2xl p-8 backdrop-blur-xl"
-          style={{ background: "rgba(17,24,39,0.7)", border: "1px solid rgba(99,102,241,0.15)", boxShadow: "0 0 60px rgba(99,102,241,0.08), 0 25px 50px rgba(0,0,0,0.4)" }}>
+          style={{ background: "rgba(255,255,255,0.9)", border: "1px solid rgba(0,0,0,0.08)", boxShadow: "0 8px 40px rgba(0,0,0,0.06)" }}>
 
-          <h2 className="text-xl font-semibold text-white mb-1">Create your account</h2>
+          <h2 className="text-xl font-semibold mb-1" style={{ color: "#0F172A" }}>Create your account</h2>
           <p className="text-sm mb-6" style={{ color: "#94A3B8" }}>Start matching top talent with AI precision</p>
 
           <form onSubmit={handleSubmit} className="space-y-5">
             {/* Email */}
             <div>
-              <label htmlFor="email" className="block text-sm font-medium mb-2" style={{ color: "#CBD5E1" }}>Email Address</label>
+              <label htmlFor="email" className="block text-sm font-medium mb-2" style={{ color: "#475569" }}>Email Address</label>
               <div className="relative">
                 <div className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
-                  <MailIcon className="w-4 h-4" style={{ color: focusedField === "email" ? "#818CF8" : "#64748B", transition: "color 200ms" }} />
+                  <MailIcon className="w-4 h-4" style={{ color: focusedField === "email" ? "#6366F1" : "#64748B", transition: "color 200ms" }} />
                 </div>
                 <input id="email" type="email" autoComplete="email" placeholder="you@university.edu"
-                  className="w-full pl-10 pr-4 py-3 rounded-xl text-sm text-white placeholder:text-slate-500 outline-none"
+                  className="w-full pl-10 pr-4 py-3 rounded-xl text-sm placeholder:text-slate-500 outline-none"
                   style={{
-                    background: "rgba(30,41,59,0.6)",
-                    border: `1px solid ${focusedField === "email" ? "rgba(99,102,241,0.5)" : "rgba(51,65,85,0.5)"}`,
+                    color: "#0F172A",
+                    background: "rgba(0,0,0,0.02)",
+                    border: `1px solid ${focusedField === "email" ? "rgba(99,102,241,0.5)" : "rgba(0,0,0,0.1)"}`,
                     boxShadow: focusedField === "email" ? "0 0 20px rgba(99,102,241,0.1)" : "none",
                     transition: "border 200ms, box-shadow 200ms",
                   }}
@@ -166,16 +167,17 @@ export default function SignupPage() {
 
             {/* Password */}
             <div>
-              <label htmlFor="password" className="block text-sm font-medium mb-2" style={{ color: "#CBD5E1" }}>Password</label>
+              <label htmlFor="password" className="block text-sm font-medium mb-2" style={{ color: "#475569" }}>Password</label>
               <div className="relative">
                 <div className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
-                  <LockIcon className="w-4 h-4" style={{ color: focusedField === "password" ? "#818CF8" : "#64748B", transition: "color 200ms" }} />
+                  <LockIcon className="w-4 h-4" style={{ color: focusedField === "password" ? "#6366F1" : "#64748B", transition: "color 200ms" }} />
                 </div>
                 <input id="password" type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="Min 6 characters"
-                  className="w-full pl-10 pr-11 py-3 rounded-xl text-sm text-white placeholder:text-slate-500 outline-none"
+                  className="w-full pl-10 pr-11 py-3 rounded-xl text-sm placeholder:text-slate-500 outline-none"
                   style={{
-                    background: "rgba(30,41,59,0.6)",
-                    border: `1px solid ${focusedField === "password" ? "rgba(99,102,241,0.5)" : "rgba(51,65,85,0.5)"}`,
+                    color: "#0F172A",
+                    background: "rgba(0,0,0,0.02)",
+                    border: `1px solid ${focusedField === "password" ? "rgba(99,102,241,0.5)" : "rgba(0,0,0,0.1)"}`,
                     boxShadow: focusedField === "password" ? "0 0 20px rgba(99,102,241,0.1)" : "none",
                     transition: "border 200ms, box-shadow 200ms",
                   }}
@@ -190,7 +192,7 @@ export default function SignupPage() {
                 <div className="mt-2 flex items-center gap-2">
                   <div className="flex-1 flex gap-1">
                     {[1, 2, 3, 4].map((i) => (
-                      <div key={i} className="h-1 flex-1 rounded-full" style={{ background: i <= passwordStrength.level ? passwordStrength.color : "rgba(51,65,85,0.5)", transition: "background 200ms" }} />
+                      <div key={i} className="h-1 flex-1 rounded-full" style={{ background: i <= passwordStrength.level ? passwordStrength.color : "rgba(0,0,0,0.1)", transition: "background 200ms" }} />
                     ))}
                   </div>
                   <span className="text-xs font-medium" style={{ color: passwordStrength.color }}>{passwordStrength.label}</span>
@@ -200,20 +202,21 @@ export default function SignupPage() {
 
             {/* Confirm Password */}
             <div>
-              <label htmlFor="confirmPassword" className="block text-sm font-medium mb-2" style={{ color: "#CBD5E1" }}>Confirm Password</label>
+              <label htmlFor="confirmPassword" className="block text-sm font-medium mb-2" style={{ color: "#475569" }}>Confirm Password</label>
               <div className="relative">
                 <div className="absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none">
-                  <ShieldCheckIcon className="w-4 h-4" style={{ color: focusedField === "confirm" ? "#818CF8" : "#64748B", transition: "color 200ms" }} />
+                  <ShieldCheckIcon className="w-4 h-4" style={{ color: focusedField === "confirm" ? "#6366F1" : "#64748B", transition: "color 200ms" }} />
                 </div>
                 <input id="confirmPassword" type={showConfirmPassword ? "text" : "password"} autoComplete="new-password" placeholder="Re-enter your password"
-                  className="w-full pl-10 pr-11 py-3 rounded-xl text-sm text-white placeholder:text-slate-500 outline-none"
+                  className="w-full pl-10 pr-11 py-3 rounded-xl text-sm placeholder:text-slate-500 outline-none"
                   style={{
-                    background: "rgba(30,41,59,0.6)",
+                    color: "#0F172A",
+                    background: "rgba(0,0,0,0.02)",
                     border: `1px solid ${focusedField === "confirm"
                       ? "rgba(99,102,241,0.5)"
                       : confirmPassword && confirmPassword !== password ? "rgba(239,68,68,0.5)"
                       : confirmPassword && confirmPassword === password ? "rgba(16,185,129,0.5)"
-                      : "rgba(51,65,85,0.5)"}`,
+                      : "rgba(0,0,0,0.1)"}`,
                     boxShadow: focusedField === "confirm" ? "0 0 20px rgba(99,102,241,0.1)" : "none",
                     transition: "border 200ms, box-shadow 200ms",
                   }}
@@ -258,22 +261,22 @@ export default function SignupPage() {
           </form>
 
           <div className="flex items-center gap-3 my-6">
-            <div className="flex-1 h-px" style={{ background: "rgba(51,65,85,0.5)" }} />
-            <span className="text-xs" style={{ color: "#64748B" }}>or</span>
-            <div className="flex-1 h-px" style={{ background: "rgba(51,65,85,0.5)" }} />
+            <div className="flex-1 h-px" style={{ background: "rgba(0,0,0,0.1)" }} />
+            <span className="text-xs" style={{ color: "#94A3B8" }}>or</span>
+            <div className="flex-1 h-px" style={{ background: "rgba(0,0,0,0.1)" }} />
           </div>
 
           <p className="text-center text-sm" style={{ color: "#94A3B8" }}>
             Already have an account?{" "}
-            <Link href="/login" className="font-medium cursor-pointer" style={{ color: "#818CF8" }}>Sign in</Link>
+            <Link href="/login" className="font-medium cursor-pointer" style={{ color: "#6366F1" }}>Sign in</Link>
           </p>
         </div>
 
         <div className="mt-6 text-center">
-          <p className="text-xs" style={{ color: "#475569" }}>&copy; {new Date().getFullYear()} Neurocruit. All rights reserved.</p>
+          <p className="text-xs" style={{ color: "#94A3B8" }}>&copy; {new Date().getFullYear()} Neurocruit. All rights reserved.</p>
           <div className="flex items-center justify-center gap-1 mt-1.5">
             <ShieldCheckIcon className="w-3 h-3" style={{ color: "#10B981" }} />
-            <span className="text-xs" style={{ color: "#64748B" }}>256-bit SSL encrypted</span>
+            <span className="text-xs" style={{ color: "#94A3B8" }}>256-bit SSL encrypted</span>
           </div>
         </div>
       </div>

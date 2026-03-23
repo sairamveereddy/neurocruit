@@ -224,40 +224,41 @@ export default function EvaluatePage() {
   };
 
   return (
-    <div className="relative min-h-screen overflow-hidden" style={{ background: "#030014" }}>
+    <div className="relative min-h-screen overflow-hidden" style={{ background: "#FFFFFF" }}>
       <div className="fixed inset-0 z-0">
         <StarsBackground starDensity={0.00035} />
-        <ShootingStars starColor="#34D399" trailColor="#059669" minSpeed={12} maxSpeed={28} minDelay={2500} maxDelay={6000} starWidth={10} starHeight={1} />
+        <ShootingStars starColor="#1E293B" trailColor="#059669" minSpeed={12} maxSpeed={28} minDelay={2500} maxDelay={6000} starWidth={10} starHeight={1} />
       </div>
 
       <div className="pointer-events-none fixed inset-0 z-[1]" aria-hidden="true">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full opacity-15"
-          style={{ background: "radial-gradient(ellipse, rgba(52,211,153,0.3) 0%, transparent 70%)" }} />
-        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-10"
-          style={{ background: "radial-gradient(circle, rgba(124,58,237,0.3) 0%, transparent 70%)" }} />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[500px] rounded-full opacity-[0.06]"
+          style={{ background: "radial-gradient(ellipse, rgba(52,211,153,0.12) 0%, transparent 70%)" }} />
+        <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full opacity-[0.04]"
+          style={{ background: "radial-gradient(circle, rgba(167,139,250,0.1) 0%, transparent 70%)" }} />
       </div>
 
       {/* Navbar */}
       <nav className="sticky top-0 z-50 mx-auto max-w-6xl" style={{ animation: "fade-in 0.6s ease-out" }}>
         <div className="mx-4 mt-4 flex items-center justify-between rounded-2xl px-6 py-3.5"
           style={{
-            background: "rgba(3,0,20,0.6)", backdropFilter: "blur(20px)", WebkitBackdropFilter: "blur(20px)",
-            border: "1px solid rgba(52,211,153,0.1)", boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
+            background: "rgba(255,255,255,0.8)", backdropFilter: "blur(20px)", WebkitBackdropFilter: "blur(20px)",
+            border: "1px solid rgba(0,0,0,0.06)", boxShadow: "0 4px 24px rgba(0,0,0,0.06)",
           }}>
           <Link href="/" className="flex items-center gap-3 cursor-pointer">
             <Image src="/neurocruit-logo.svg" alt="Neurocruit" width={20} height={20} className="rounded" />
-            <span className="text-xl font-bold tracking-tight text-white">
-              Neuro<span style={{ color: "#A78BFA" }}>cruit</span>
+            <span className="text-xl font-bold tracking-tight">
+              <span style={{ color: "#0F172A" }}>Neuro</span>
+              <span style={{ color: "#A78BFA" }}>cruit</span>
             </span>
           </Link>
           <div className="flex items-center gap-3">
-            <Link href="/" className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-white"
+            <Link href="/" className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-[#0F172A]"
               style={{ color: "#94A3B8" }}>
               <ArrowLeftIcon className="w-3.5 h-3.5" />
               Home
             </Link>
             <Link href="/recruiters"
-              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-white"
+              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-[#0F172A]"
               style={{ color: "#FBBF24" }}>
               Recruiters
             </Link>
@@ -280,7 +281,7 @@ export default function EvaluatePage() {
           <TrendUpIcon className="w-4 h-4" />
           Resume Evaluation
         </div>
-        <h1 className="text-4xl md:text-5xl font-bold text-white mb-4 tracking-tight">
+        <h1 className="text-4xl md:text-5xl font-bold mb-4 tracking-tight" style={{ color: "#0F172A" }}>
           Evaluate Your <span style={{ color: "#34D399" }}>Resume</span>
         </h1>
         <p className="text-lg max-w-2xl mx-auto mb-10" style={{ color: "#94A3B8" }}>
@@ -293,8 +294,8 @@ export default function EvaluatePage() {
       <section className="relative z-10 mx-auto max-w-3xl px-6 pb-8" style={{ animation: "fade-in-up 0.7s ease-out 0.1s both" }}>
         <form onSubmit={handleEvaluate}>
           <div className="rounded-2xl p-6 space-y-5" style={{
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(52,211,153,0.12)",
-            boxShadow: "0 8px 40px rgba(0,0,0,0.2)",
+            background: "rgba(0,0,0,0.02)", border: "1px solid rgba(52,211,153,0.12)",
+            boxShadow: "0 4px 24px rgba(0,0,0,0.06)",
           }}>
             {/* Target role */}
             <div>
@@ -307,8 +308,8 @@ export default function EvaluatePage() {
                 value={targetRole}
                 onChange={(e) => setTargetRole(e.target.value)}
                 placeholder="e.g. Senior AI/ML Engineer, Full Stack Developer, Data Scientist"
-                className="w-full px-4 py-3 rounded-xl text-sm text-white placeholder:text-slate-500 outline-none transition-all duration-200 focus:ring-1 focus:ring-emerald-500/30"
-                style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}
+                className="w-full px-4 py-3 rounded-xl text-sm placeholder:text-slate-500 outline-none transition-all duration-200 focus:ring-1 focus:ring-emerald-500/30"
+                style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)", color: "#0F172A" }}
               />
             </div>
 
@@ -317,10 +318,10 @@ export default function EvaluatePage() {
               <label className="block text-xs font-semibold uppercase tracking-wider mb-2" style={{ color: "#34D399" }}>
                 Upload Resume
               </label>
-              <label className="flex flex-col items-center justify-center w-full py-8 rounded-xl cursor-pointer transition-all duration-200 hover:bg-white/[0.04]"
-                style={{ background: "rgba(255,255,255,0.02)", border: "2px dashed rgba(52,211,153,0.2)" }}>
+              <label className="flex flex-col items-center justify-center w-full py-8 rounded-xl cursor-pointer transition-all duration-200 hover:bg-black/[0.02] hover:shadow-md"
+                style={{ background: "rgba(0,0,0,0.02)", border: "2px dashed rgba(52,211,153,0.2)" }}>
                 <UploadIcon className="w-8 h-8 mb-3" style={{ color: "#34D399" }} />
-                <span className="text-sm font-medium text-white mb-1">
+                <span className="text-sm font-medium mb-1" style={{ color: "#0F172A" }}>
                   {fileName || "Click to upload your resume"}
                 </span>
                 <span className="text-xs" style={{ color: "#64748B" }}>
@@ -340,8 +341,8 @@ export default function EvaluatePage() {
                 value={resumeText}
                 onChange={(e) => setResumeText(e.target.value)}
                 placeholder="Paste your resume content here... Include your skills, experience, projects, education, etc."
-                className="w-full min-h-[120px] px-4 py-3 rounded-xl text-sm text-white placeholder:text-slate-500 outline-none resize-vertical transition-all duration-200 focus:ring-1 focus:ring-emerald-500/30"
-                style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}
+                className="w-full min-h-[120px] px-4 py-3 rounded-xl text-sm placeholder:text-slate-500 outline-none resize-vertical transition-all duration-200 focus:ring-1 focus:ring-emerald-500/30"
+                style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)", color: "#0F172A" }}
               />
             </div>
 
@@ -378,11 +379,11 @@ export default function EvaluatePage() {
 
           {/* Overall Score */}
           <div className="text-center p-8 rounded-2xl" style={{
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(52,211,153,0.12)",
+            background: "rgba(0,0,0,0.02)", border: "1px solid rgba(52,211,153,0.12)",
           }}>
             <div className="relative w-28 h-28 mx-auto mb-4">
               <svg className="w-28 h-28 -rotate-90" viewBox="0 0 120 120">
-                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="6" />
+                <circle cx="60" cy="60" r="52" fill="none" stroke="rgba(0,0,0,0.06)" strokeWidth="6" />
                 <circle cx="60" cy="60" r="52" fill="none"
                   stroke={result.overallScore >= 70 ? "#34D399" : result.overallScore >= 40 ? "#FBBF24" : "#EF4444"}
                   strokeWidth="6"
@@ -391,11 +392,11 @@ export default function EvaluatePage() {
                   style={{ transition: "stroke-dasharray 1s ease-out" }} />
               </svg>
               <div className="absolute inset-0 flex flex-col items-center justify-center">
-                <span className="text-3xl font-bold text-white">{result.overallScore}%</span>
+                <span className="text-3xl font-bold" style={{ color: "#0F172A" }}>{result.overallScore}%</span>
                 <span className="text-xs" style={{ color: "#94A3B8" }}>Skill Match</span>
               </div>
             </div>
-            <h3 className="text-lg font-semibold text-white mb-1">
+            <h3 className="text-lg font-semibold mb-1" style={{ color: "#0F172A" }}>
               {result.role} Evaluation
             </h3>
             <p className="text-sm" style={{ color: "#64748B" }}>
@@ -406,11 +407,11 @@ export default function EvaluatePage() {
           <div className="grid md:grid-cols-2 gap-6">
             {/* Your Skills */}
             <div className="p-6 rounded-2xl" style={{
-              background: "rgba(255,255,255,0.02)", border: "1px solid rgba(52,211,153,0.1)",
+              background: "rgba(0,0,0,0.02)", border: "1px solid rgba(52,211,153,0.1)",
             }}>
               <div className="flex items-center gap-2 mb-4">
                 <CheckIcon className="w-4 h-4" style={{ color: "#34D399" }} />
-                <h3 className="text-sm font-semibold text-white">Your Skills ({result.yourSkills.length})</h3>
+                <h3 className="text-sm font-semibold" style={{ color: "#0F172A" }}>Your Skills ({result.yourSkills.length})</h3>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {result.yourSkills.length > 0 ? result.yourSkills.map((skill) => (
@@ -426,11 +427,11 @@ export default function EvaluatePage() {
 
             {/* Missing Skills */}
             <div className="p-6 rounded-2xl" style={{
-              background: "rgba(255,255,255,0.02)", border: "1px solid rgba(239,68,68,0.1)",
+              background: "rgba(0,0,0,0.02)", border: "1px solid rgba(239,68,68,0.1)",
             }}>
               <div className="flex items-center gap-2 mb-4">
                 <AlertIcon className="w-4 h-4" style={{ color: "#EF4444" }} />
-                <h3 className="text-sm font-semibold text-white">Skill Gaps ({result.missingSkills.length})</h3>
+                <h3 className="text-sm font-semibold" style={{ color: "#0F172A" }}>Skill Gaps ({result.missingSkills.length})</h3>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {result.missingSkills.length > 0 ? result.missingSkills.map((gap) => {
@@ -451,11 +452,11 @@ export default function EvaluatePage() {
 
           {/* Strengths */}
           <div className="p-6 rounded-2xl" style={{
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(167,139,250,0.1)",
+            background: "rgba(0,0,0,0.02)", border: "1px solid rgba(167,139,250,0.1)",
           }}>
             <div className="flex items-center gap-2 mb-4">
               <SparklesIcon className="w-4 h-4" style={{ color: "#A78BFA" }} />
-              <h3 className="text-sm font-semibold text-white">Strengths</h3>
+              <h3 className="text-sm font-semibold" style={{ color: "#0F172A" }}>Strengths</h3>
             </div>
             <ul className="space-y-2">
               {result.strengths.map((s, i) => (
@@ -469,11 +470,11 @@ export default function EvaluatePage() {
 
           {/* Improvement Tips */}
           <div className="p-6 rounded-2xl" style={{
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(251,191,36,0.1)",
+            background: "rgba(0,0,0,0.02)", border: "1px solid rgba(251,191,36,0.1)",
           }}>
             <div className="flex items-center gap-2 mb-4">
               <TrendUpIcon className="w-4 h-4" style={{ color: "#FBBF24" }} />
-              <h3 className="text-sm font-semibold text-white">How to Improve</h3>
+              <h3 className="text-sm font-semibold" style={{ color: "#0F172A" }}>How to Improve</h3>
             </div>
             <ul className="space-y-3">
               {result.improvements.map((tip, i) => (
@@ -490,11 +491,11 @@ export default function EvaluatePage() {
 
           {/* Top Skills in Role */}
           <div className="p-6 rounded-2xl" style={{
-            background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)",
+            background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)",
           }}>
             <div className="flex items-center gap-2 mb-4">
               <TrendUpIcon className="w-4 h-4" style={{ color: "#22D3EE" }} />
-              <h3 className="text-sm font-semibold text-white">Top Skills for {result.role} Roles</h3>
+              <h3 className="text-sm font-semibold" style={{ color: "#0F172A" }}>Top Skills for {result.role} Roles</h3>
             </div>
             <div className="flex flex-wrap gap-1.5">
               {result.topSkillsForRole.map((skill) => {
@@ -502,9 +503,9 @@ export default function EvaluatePage() {
                 return (
                   <span key={skill} className="px-2.5 py-1 rounded-lg text-xs font-medium flex items-center gap-1"
                     style={{
-                      background: hasSkill ? "rgba(52,211,153,0.1)" : "rgba(255,255,255,0.03)",
+                      background: hasSkill ? "rgba(52,211,153,0.1)" : "rgba(0,0,0,0.03)",
                       color: hasSkill ? "#34D399" : "#64748B",
-                      border: `1px solid ${hasSkill ? "rgba(52,211,153,0.15)" : "rgba(255,255,255,0.06)"}`,
+                      border: `1px solid ${hasSkill ? "rgba(52,211,153,0.15)" : "rgba(0,0,0,0.06)"}`,
                     }}>
                     {hasSkill && <CheckIcon className="w-3 h-3" />}
                     {skill}

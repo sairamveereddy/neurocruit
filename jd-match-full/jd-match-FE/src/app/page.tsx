@@ -158,43 +158,43 @@ const features = [
     icon: BrainCircuitIcon,
     title: "AI-Powered JD Analysis",
     description: "Powered by Claude AI, our engine reads your job description and automatically extracts skills, programming languages, experience requirements, and job titles.",
-    iconColor: "#A78BFA",
-    borderColor: "rgba(167, 139, 250, 0.15)",
+    iconColor: "#7C3AED",
+    borderColor: "rgba(124, 58, 237, 0.15)",
   },
   {
     icon: TargetIcon,
     title: "Smart Match Scoring",
     description: "Every resume gets a weighted score: 60% skills match, 20% experience alignment, 20% language proficiency — normalized to a clear 0–100 score.",
-    iconColor: "#22D3EE",
-    borderColor: "rgba(34, 211, 238, 0.15)",
+    iconColor: "#0891B2",
+    borderColor: "rgba(8, 145, 178, 0.15)",
   },
   {
     icon: FileTextIcon,
     title: "Resume Viewer & Download",
     description: "View matched resumes as PDFs directly in your browser or download them instantly. All files served securely from AWS S3.",
-    iconColor: "#34D399",
-    borderColor: "rgba(52, 211, 153, 0.15)",
+    iconColor: "#059669",
+    borderColor: "rgba(5, 150, 105, 0.15)",
   },
   {
     icon: ZapIcon,
     title: "Instant Results",
     description: "From paste to ranked results in under 3 seconds. No manual filtering, no spreadsheet wrangling — just AI-ranked candidates.",
-    iconColor: "#FBBF24",
-    borderColor: "rgba(251, 191, 36, 0.15)",
+    iconColor: "#D97706",
+    borderColor: "rgba(217, 119, 6, 0.15)",
   },
   {
     icon: CodeIcon,
     title: "AI + Manual Modes",
     description: "Let AI extract everything automatically, or switch to manual mode to fine-tune with your own job title, skills, languages, and experience filters.",
-    iconColor: "#FB7185",
-    borderColor: "rgba(251, 113, 133, 0.15)",
+    iconColor: "#E11D48",
+    borderColor: "rgba(225, 29, 72, 0.15)",
   },
   {
     icon: ShieldIcon,
     title: "Enterprise-Grade Security",
     description: "JWT authentication, encrypted credentials, and GDPR-compliant data handling. Your data stays protected end to end.",
-    iconColor: "#60A5FA",
-    borderColor: "rgba(96, 165, 250, 0.15)",
+    iconColor: "#2563EB",
+    borderColor: "rgba(37, 99, 235, 0.15)",
   },
 ];
 
@@ -211,29 +211,29 @@ const steps = [
     step: "01",
     title: "Paste Your Job Description",
     description: "Drop in any JD. Our AI engine powered by Claude reads the full context — understanding skills, languages, experience, and role nuances automatically.",
-    color: "#A78BFA",
+    color: "#7C3AED",
   },
   {
     icon: SearchIcon,
     step: "02",
     title: "AI Matches & Ranks",
     description: "The neural engine scans your resume database, scores each candidate on skills (60%), experience (20%), and languages (20%), then ranks them instantly.",
-    color: "#22D3EE",
+    color: "#0891B2",
   },
   {
     icon: ChartIcon,
     step: "03",
     title: "Review, View & Download",
     description: "See ranked results with match scores, extracted requirements, and skill breakdowns. View or download any resume PDF directly from the dashboard.",
-    color: "#34D399",
+    color: "#059669",
   },
 ];
 
 const aiExtractedTags = [
-  { label: "Job Title", example: "Senior Full Stack Developer", color: "#A78BFA" },
-  { label: "Skills", example: "React, Node.js, AWS, Docker, CI/CD", color: "#22D3EE" },
-  { label: "Languages", example: "JavaScript, Python, TypeScript", color: "#34D399" },
-  { label: "Experience", example: "5+ years", color: "#FBBF24" },
+  { label: "Job Title", example: "Senior Full Stack Developer", color: "#7C3AED" },
+  { label: "Skills", example: "React, Node.js, AWS, Docker, CI/CD", color: "#0891B2" },
+  { label: "Languages", example: "JavaScript, Python, TypeScript", color: "#059669" },
+  { label: "Experience", example: "5+ years", color: "#D97706" },
 ];
 
 const trustPoints = [
@@ -259,13 +259,13 @@ const forRecruiters = [
 
 export default function Home() {
   return (
-    <div className="relative min-h-screen overflow-hidden" style={{ background: "#030014" }}>
+    <div className="relative min-h-screen overflow-hidden" style={{ background: "#FFFFFF" }}>
 
       {/* Stars + Shooting Stars */}
       <div className="fixed inset-0 z-0">
         <StarsBackground starDensity={0.0004} />
         <ShootingStars
-          starColor="#A78BFA"
+          starColor="#1E293B"
           trailColor="#7C3AED"
           minSpeed={15}
           maxSpeed={35}
@@ -278,51 +278,51 @@ export default function Home() {
 
       {/* Gradient overlays */}
       <div className="pointer-events-none fixed inset-0 z-[1]" aria-hidden="true">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[600px] rounded-full opacity-20"
-          style={{ background: "radial-gradient(ellipse, rgba(124,58,237,0.3) 0%, transparent 70%)" }} />
-        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full opacity-10"
-          style={{ background: "radial-gradient(circle, rgba(46,185,223,0.4) 0%, transparent 70%)" }} />
-        <div className="absolute top-1/2 right-0 w-[400px] h-[400px] rounded-full opacity-10"
-          style={{ background: "radial-gradient(circle, rgba(202,138,4,0.3) 0%, transparent 70%)" }} />
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[600px] rounded-full opacity-10"
+          style={{ background: "radial-gradient(ellipse, rgba(124,58,237,0.2) 0%, transparent 70%)" }} />
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] rounded-full opacity-5"
+          style={{ background: "radial-gradient(circle, rgba(8,145,178,0.3) 0%, transparent 70%)" }} />
+        <div className="absolute top-1/2 right-0 w-[400px] h-[400px] rounded-full opacity-5"
+          style={{ background: "radial-gradient(circle, rgba(217,119,6,0.2) 0%, transparent 70%)" }} />
       </div>
 
       {/* ─── Navbar ─── */}
       <nav className="sticky top-0 z-50 mx-auto max-w-6xl" style={{ animation: "fade-in 0.6s ease-out" }}>
         <div className="mx-4 mt-4 flex items-center justify-between rounded-2xl px-6 py-3.5"
           style={{
-            background: "rgba(3,0,20,0.6)",
+            background: "rgba(255,255,255,0.8)",
             backdropFilter: "blur(20px)",
             WebkitBackdropFilter: "blur(20px)",
-            border: "1px solid rgba(124,58,237,0.1)",
-            boxShadow: "0 8px 32px rgba(0,0,0,0.3)",
+            border: "1px solid rgba(0,0,0,0.06)",
+            boxShadow: "0 4px 24px rgba(0,0,0,0.06)",
           }}>
           <Link href="/" className="flex items-center gap-3 cursor-pointer">
             <Image src="/neurocruit-logo.svg" alt="Neurocruit" width={20} height={20} className="rounded" />
-            <span className="text-xl font-bold tracking-tight text-white">
-              Neuro<span style={{ color: "#A78BFA" }}>cruit</span>
+            <span className="text-xl font-bold tracking-tight" style={{ color: "#0F172A" }}>
+              Neuro<span style={{ color: "#7C3AED" }}>cruit</span>
             </span>
           </Link>
           <div className="flex items-center gap-3">
             <Link href="/recruiters"
-              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-white"
-              style={{ color: "#FBBF24" }}>
+              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:opacity-80"
+              style={{ color: "#D97706" }}>
               Recruiters
             </Link>
             <Link href="/evaluate"
-              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-white"
-              style={{ color: "#34D399" }}>
+              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:opacity-80"
+              style={{ color: "#059669" }}>
               Resume Check
             </Link>
             <Link href="/login"
-              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:text-white"
-              style={{ color: "#CBD5E1" }}>
+              className="px-5 py-2 rounded-xl text-sm font-medium cursor-pointer transition-colors duration-200 hover:opacity-80"
+              style={{ color: "#475569" }}>
               Sign In
             </Link>
             <Link href="/signup"
-              className="px-5 py-2.5 rounded-xl text-sm font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_30px_rgba(124,58,237,0.5)]"
+              className="px-5 py-2.5 rounded-xl text-sm font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_30px_rgba(124,58,237,0.4)]"
               style={{
                 background: "linear-gradient(135deg, #7C3AED, #6D28D9)",
-                boxShadow: "0 0 20px rgba(124,58,237,0.3), inset 0 1px 0 rgba(255,255,255,0.1)",
+                boxShadow: "0 2px 12px rgba(124,58,237,0.25)",
               }}>
               Get Started
             </Link>
@@ -336,18 +336,18 @@ export default function Home() {
 
         <div className="inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full mb-10 text-sm font-medium cursor-default"
           style={{
-            background: "rgba(124,58,237,0.1)", border: "1px solid rgba(124,58,237,0.2)",
-            color: "#A78BFA", backdropFilter: "blur(8px)",
+            background: "rgba(124,58,237,0.06)", border: "1px solid rgba(124,58,237,0.15)",
+            color: "#7C3AED", backdropFilter: "blur(8px)",
           }}>
           <SparklesIcon className="w-4 h-4" />
           AI-Powered Talent Intelligence
         </div>
 
-        <h1 className="text-5xl md:text-6xl lg:text-[5.25rem] font-bold leading-[1.08] tracking-tight text-white mb-7">
+        <h1 className="text-5xl md:text-6xl lg:text-[5.25rem] font-bold leading-[1.08] tracking-tight mb-7" style={{ color: "#0F172A" }}>
           Connect Talent with
           <br />
           <span style={{
-            background: "linear-gradient(135deg, #A78BFA 0%, #7C3AED 40%, #2EB9DF 70%, #CA8A04 100%)",
+            background: "linear-gradient(135deg, #7C3AED 0%, #6D28D9 40%, #0891B2 70%, #D97706 100%)",
             backgroundSize: "200% 200%",
             WebkitBackgroundClip: "text",
             WebkitTextFillColor: "transparent",
@@ -357,34 +357,34 @@ export default function Home() {
           </span>
         </h1>
 
-        <p className="text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed" style={{ color: "#94A3B8" }}>
+        <p className="text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed" style={{ color: "#64748B" }}>
           Paste a job description and watch AI extract requirements, scan your resume database,
           and rank the best candidates — all in under 3 seconds.
         </p>
 
         <div className="flex items-center justify-center gap-4 flex-wrap mb-8">
           <Link href="/signup"
-            className="group inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_60px_rgba(124,58,237,0.5)] hover:-translate-y-0.5"
+            className="group inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_40px_rgba(124,58,237,0.4)] hover:-translate-y-0.5"
             style={{
               background: "linear-gradient(135deg, #7C3AED, #6D28D9)",
-              boxShadow: "0 0 40px rgba(124,58,237,0.35), 0 4px 20px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)",
+              boxShadow: "0 4px 20px rgba(124,58,237,0.3)",
             }}>
             Start Matching Free
             <ArrowRightIcon className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
           </Link>
           <Link href="/login"
-            className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-medium cursor-pointer transition-all duration-300 hover:bg-white/[0.06] hover:border-white/15"
+            className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-medium cursor-pointer transition-all duration-300 hover:bg-black/[0.04]"
             style={{
-              color: "#CBD5E1", background: "rgba(255,255,255,0.03)",
-              border: "1px solid rgba(255,255,255,0.08)", backdropFilter: "blur(8px)",
+              color: "#475569", background: "rgba(0,0,0,0.02)",
+              border: "1px solid rgba(0,0,0,0.08)", backdropFilter: "blur(8px)",
             }}>
             Sign In to Dashboard
           </Link>
           <Link href="/recruiters"
-            className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-medium cursor-pointer transition-all duration-300 hover:bg-white/[0.06] hover:border-white/15"
+            className="inline-flex items-center gap-2.5 px-9 py-4 rounded-2xl text-base font-medium cursor-pointer transition-all duration-300 hover:bg-amber-50"
             style={{
-              color: "#FBBF24", background: "rgba(202,138,4,0.08)",
-              border: "1px solid rgba(202,138,4,0.2)", backdropFilter: "blur(8px)",
+              color: "#D97706", background: "rgba(217,119,6,0.05)",
+              border: "1px solid rgba(217,119,6,0.15)", backdropFilter: "blur(8px)",
             }}>
             <BriefcaseIcon className="w-4 h-4" />
             Recruiters
@@ -393,8 +393,8 @@ export default function Home() {
 
         <div className="flex items-center justify-center gap-6 flex-wrap">
           {trustPoints.map((point) => (
-            <div key={point} className="flex items-center gap-1.5 text-sm" style={{ color: "#64748B" }}>
-              <CheckCircleIcon className="w-3.5 h-3.5" style={{ color: "#34D399" }} />
+            <div key={point} className="flex items-center gap-1.5 text-sm" style={{ color: "#94A3B8" }}>
+              <CheckCircleIcon className="w-3.5 h-3.5" style={{ color: "#059669" }} />
               {point}
             </div>
           ))}
@@ -407,13 +407,13 @@ export default function Home() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {stats.map((stat) => (
             <div key={stat.label}
-              className="text-center p-6 rounded-2xl cursor-default transition-all duration-300 hover:bg-white/[0.04] hover:border-violet-500/15 hover:shadow-[0_8px_32px_rgba(124,58,237,0.08)]"
+              className="text-center p-6 rounded-2xl cursor-default transition-all duration-300 hover:bg-violet-50/50 hover:shadow-md"
               style={{
-                background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
-                border: "1px solid rgba(255,255,255,0.05)",
+                background: "rgba(0,0,0,0.01)", backdropFilter: "blur(12px)",
+                border: "1px solid rgba(0,0,0,0.06)",
               }}>
-              <div className="text-3xl md:text-4xl font-bold text-white mb-1">{stat.value}</div>
-              <div className="text-sm" style={{ color: "#64748B" }}>{stat.label}</div>
+              <div className="text-3xl md:text-4xl font-bold mb-1" style={{ color: "#0F172A" }}>{stat.value}</div>
+              <div className="text-sm" style={{ color: "#94A3B8" }}>{stat.label}</div>
             </div>
           ))}
         </div>
@@ -422,10 +422,10 @@ export default function Home() {
       {/* ─── AI Extraction Preview ─── */}
       <section className="relative z-10 mx-auto max-w-5xl px-6 pb-28">
         <div className="text-center mb-14" style={{ animation: "fade-in-up 0.7s ease-out 0.2s both" }}>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#CA8A04" }}>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#D97706" }}>
             Powered by Claude AI
           </p>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">
+          <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>
             AI Reads Your JD,<br className="hidden md:block" /> Extracts Everything
           </h2>
           <p className="text-lg max-w-2xl mx-auto" style={{ color: "#64748B" }}>
@@ -437,48 +437,48 @@ export default function Home() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4" style={{ animation: "fade-in-up 0.7s ease-out 0.35s both" }}>
           {aiExtractedTags.map((tag) => (
             <div key={tag.label}
-              className="p-5 rounded-2xl transition-all duration-300 hover:-translate-y-1"
+              className="p-5 rounded-2xl transition-all duration-300 hover:-translate-y-1 hover:shadow-md"
               style={{
-                background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
+                background: "rgba(255,255,255,0.8)", backdropFilter: "blur(12px)",
                 border: `1px solid ${tag.color}20`,
               }}>
               <p className="text-xs font-bold uppercase tracking-[0.15em] mb-2" style={{ color: tag.color }}>
                 {tag.label}
               </p>
-              <p className="text-sm font-medium text-white leading-relaxed">{tag.example}</p>
+              <p className="text-sm font-medium leading-relaxed" style={{ color: "#1E293B" }}>{tag.example}</p>
             </div>
           ))}
         </div>
 
         <div className="mt-10 p-6 rounded-2xl" style={{
-          background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.05)",
+          background: "rgba(0,0,0,0.01)", border: "1px solid rgba(0,0,0,0.06)",
           animation: "fade-in-up 0.7s ease-out 0.45s both",
         }}>
           <div className="flex items-center gap-2 mb-4">
-            <SparklesIcon className="w-4 h-4" style={{ color: "#A78BFA" }} />
-            <span className="text-xs font-semibold uppercase tracking-wider" style={{ color: "#A78BFA" }}>Sample JD Input</span>
+            <SparklesIcon className="w-4 h-4" style={{ color: "#7C3AED" }} />
+            <span className="text-xs font-semibold uppercase tracking-wider" style={{ color: "#7C3AED" }}>Sample JD Input</span>
           </div>
-          <p className="text-sm leading-relaxed" style={{ color: "#94A3B8" }}>
+          <p className="text-sm leading-relaxed" style={{ color: "#64748B" }}>
             &quot;We are looking for a Senior Full Stack Developer with 5+ years of experience in React, Node.js,
             and AWS. The ideal candidate should be proficient in JavaScript and Python, with experience
             in Docker, CI/CD pipelines, and microservices architecture...&quot;
           </p>
-          <div className="mt-4 pt-4 flex items-center gap-2 flex-wrap" style={{ borderTop: "1px solid rgba(255,255,255,0.05)" }}>
-            <span className="text-[10px] font-bold uppercase tracking-wider" style={{ color: "#64748B" }}>AI extracts:</span>
+          <div className="mt-4 pt-4 flex items-center gap-2 flex-wrap" style={{ borderTop: "1px solid rgba(0,0,0,0.06)" }}>
+            <span className="text-[10px] font-bold uppercase tracking-wider" style={{ color: "#94A3B8" }}>AI extracts:</span>
             {["React", "Node.js", "AWS", "Docker", "CI/CD"].map((skill) => (
               <span key={skill} className="px-2 py-0.5 rounded-md text-xs font-medium"
-                style={{ background: "rgba(167,139,250,0.1)", color: "#A78BFA", border: "1px solid rgba(167,139,250,0.15)" }}>
+                style={{ background: "rgba(124,58,237,0.08)", color: "#7C3AED", border: "1px solid rgba(124,58,237,0.12)" }}>
                 {skill}
               </span>
             ))}
             {["JavaScript", "Python"].map((lang) => (
               <span key={lang} className="px-2 py-0.5 rounded-md text-xs font-medium"
-                style={{ background: "rgba(52,211,153,0.1)", color: "#34D399", border: "1px solid rgba(52,211,153,0.15)" }}>
+                style={{ background: "rgba(5,150,105,0.08)", color: "#059669", border: "1px solid rgba(5,150,105,0.12)" }}>
                 {lang}
               </span>
             ))}
             <span className="px-2 py-0.5 rounded-md text-xs font-medium"
-              style={{ background: "rgba(251,191,36,0.1)", color: "#FBBF24", border: "1px solid rgba(251,191,36,0.15)" }}>
+              style={{ background: "rgba(217,119,6,0.08)", color: "#D97706", border: "1px solid rgba(217,119,6,0.12)" }}>
               5+ yrs
             </span>
           </div>
@@ -488,8 +488,8 @@ export default function Home() {
       {/* ─── Features ─── */}
       <section className="relative z-10 mx-auto max-w-6xl px-6 pb-28">
         <div className="text-center mb-16" style={{ animation: "fade-in-up 0.7s ease-out 0.2s both" }}>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#A78BFA" }}>Features</p>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#7C3AED" }}>Features</p>
+          <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>
             Everything You Need to<br className="hidden md:block" /> Hire Smarter
           </h2>
           <p className="text-lg max-w-xl mx-auto" style={{ color: "#64748B" }}>
@@ -499,18 +499,18 @@ export default function Home() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {features.map((feature, i) => (
             <div key={feature.title}
-              className="group relative p-7 rounded-2xl cursor-default transition-all duration-300 hover:bg-white/[0.04] hover:-translate-y-1"
+              className="group relative p-7 rounded-2xl cursor-default transition-all duration-300 hover:shadow-lg hover:-translate-y-1"
               style={{
-                background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
+                background: "rgba(255,255,255,0.8)", backdropFilter: "blur(12px)",
                 border: `1px solid ${feature.borderColor}`,
                 animation: `fade-in-up 0.5s ease-out ${0.3 + i * 0.08}s both`,
               }}>
               <div className="w-12 h-12 rounded-xl flex items-center justify-center mb-5"
-                style={{ background: "rgba(255,255,255,0.04)", border: `1px solid ${feature.borderColor}` }}>
+                style={{ background: `${feature.iconColor}10`, border: `1px solid ${feature.borderColor}` }}>
                 <feature.icon className="w-5 h-5" style={{ color: feature.iconColor }} />
               </div>
-              <h3 className="text-lg font-semibold text-white mb-2.5">{feature.title}</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "#94A3B8" }}>{feature.description}</p>
+              <h3 className="text-lg font-semibold mb-2.5" style={{ color: "#0F172A" }}>{feature.title}</h3>
+              <p className="text-sm leading-relaxed" style={{ color: "#64748B" }}>{feature.description}</p>
             </div>
           ))}
         </div>
@@ -519,8 +519,8 @@ export default function Home() {
       {/* ─── How It Works ─── */}
       <section className="relative z-10 mx-auto max-w-5xl px-6 pb-28">
         <div className="text-center mb-16" style={{ animation: "fade-in-up 0.7s ease-out 0.2s both" }}>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#22D3EE" }}>How It Works</p>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">Three Simple Steps</h2>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#0891B2" }}>How It Works</p>
+          <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>Three Simple Steps</h2>
           <p className="text-lg max-w-xl mx-auto" style={{ color: "#64748B" }}>
             From job description to ranked candidates in under a minute.
           </p>
@@ -528,10 +528,10 @@ export default function Home() {
         <div className="grid md:grid-cols-3 gap-6">
           {steps.map((item, i) => (
             <div key={item.step}
-              className="relative text-center p-8 rounded-2xl cursor-default transition-all duration-300 hover:bg-white/[0.04]"
+              className="relative text-center p-8 rounded-2xl cursor-default transition-all duration-300 hover:shadow-lg"
               style={{
-                background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
-                border: "1px solid rgba(255,255,255,0.05)",
+                background: "rgba(255,255,255,0.8)", backdropFilter: "blur(12px)",
+                border: "1px solid rgba(0,0,0,0.06)",
                 animation: `fade-in-up 0.5s ease-out ${0.3 + i * 0.12}s both`,
               }}>
               <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl mb-6"
@@ -541,11 +541,11 @@ export default function Home() {
               <div className="text-xs font-bold tracking-[0.15em] uppercase mb-3" style={{ color: item.color }}>
                 Step {item.step}
               </div>
-              <h3 className="text-xl font-semibold text-white mb-3">{item.title}</h3>
-              <p className="text-sm leading-relaxed" style={{ color: "#94A3B8" }}>{item.description}</p>
+              <h3 className="text-xl font-semibold mb-3" style={{ color: "#0F172A" }}>{item.title}</h3>
+              <p className="text-sm leading-relaxed" style={{ color: "#64748B" }}>{item.description}</p>
               {i < steps.length - 1 && (
                 <div className="hidden md:block absolute top-1/2 -right-4 -translate-y-1/2" aria-hidden="true">
-                  <div className="w-2 h-2 rounded-full" style={{ background: "#334155" }} />
+                  <div className="w-2 h-2 rounded-full" style={{ background: "#CBD5E1" }} />
                 </div>
               )}
             </div>
@@ -556,53 +556,53 @@ export default function Home() {
       {/* ─── For Students & Recruiters ─── */}
       <section className="relative z-10 mx-auto max-w-5xl px-6 pb-28">
         <div className="text-center mb-14" style={{ animation: "fade-in-up 0.7s ease-out 0.2s both" }}>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#34D399" }}>Built for Both Sides</p>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#059669" }}>Built for Both Sides</p>
+          <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>
             Students & Recruiters
           </h2>
         </div>
         <div className="grid md:grid-cols-2 gap-6" style={{ animation: "fade-in-up 0.7s ease-out 0.35s both" }}>
           {/* Students */}
-          <div className="p-8 rounded-2xl transition-all duration-300 hover:bg-white/[0.04]"
+          <div className="p-8 rounded-2xl transition-all duration-300 hover:shadow-lg"
             style={{
-              background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
-              border: "1px solid rgba(167,139,250,0.12)",
+              background: "rgba(255,255,255,0.8)", backdropFilter: "blur(12px)",
+              border: "1px solid rgba(124,58,237,0.12)",
             }}>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-xl flex items-center justify-center"
-                style={{ background: "rgba(167,139,250,0.1)", border: "1px solid rgba(167,139,250,0.15)" }}>
-                <GraduationCapIcon className="w-6 h-6" style={{ color: "#A78BFA" }} />
+                style={{ background: "rgba(124,58,237,0.08)", border: "1px solid rgba(124,58,237,0.12)" }}>
+                <GraduationCapIcon className="w-6 h-6" style={{ color: "#7C3AED" }} />
               </div>
-              <h3 className="text-xl font-semibold text-white">For Students</h3>
+              <h3 className="text-xl font-semibold" style={{ color: "#0F172A" }}>For Students</h3>
             </div>
             <ul className="space-y-3">
               {forStudents.map((point) => (
                 <li key={point} className="flex items-start gap-3">
-                  <CheckCircleIcon className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#A78BFA" }} />
-                  <span className="text-sm leading-relaxed" style={{ color: "#94A3B8" }}>{point}</span>
+                  <CheckCircleIcon className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#7C3AED" }} />
+                  <span className="text-sm leading-relaxed" style={{ color: "#64748B" }}>{point}</span>
                 </li>
               ))}
             </ul>
           </div>
 
           {/* Recruiters */}
-          <div className="p-8 rounded-2xl transition-all duration-300 hover:bg-white/[0.04]"
+          <div className="p-8 rounded-2xl transition-all duration-300 hover:shadow-lg"
             style={{
-              background: "rgba(255,255,255,0.02)", backdropFilter: "blur(12px)",
-              border: "1px solid rgba(34,211,238,0.12)",
+              background: "rgba(255,255,255,0.8)", backdropFilter: "blur(12px)",
+              border: "1px solid rgba(8,145,178,0.12)",
             }}>
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-xl flex items-center justify-center"
-                style={{ background: "rgba(34,211,238,0.1)", border: "1px solid rgba(34,211,238,0.15)" }}>
-                <BriefcaseIcon className="w-6 h-6" style={{ color: "#22D3EE" }} />
+                style={{ background: "rgba(8,145,178,0.08)", border: "1px solid rgba(8,145,178,0.12)" }}>
+                <BriefcaseIcon className="w-6 h-6" style={{ color: "#0891B2" }} />
               </div>
-              <h3 className="text-xl font-semibold text-white">For Recruiters</h3>
+              <h3 className="text-xl font-semibold" style={{ color: "#0F172A" }}>For Recruiters</h3>
             </div>
             <ul className="space-y-3">
               {forRecruiters.map((point) => (
                 <li key={point} className="flex items-start gap-3">
-                  <CheckCircleIcon className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#22D3EE" }} />
-                  <span className="text-sm leading-relaxed" style={{ color: "#94A3B8" }}>{point}</span>
+                  <CheckCircleIcon className="w-4 h-4 shrink-0 mt-0.5" style={{ color: "#0891B2" }} />
+                  <span className="text-sm leading-relaxed" style={{ color: "#64748B" }}>{point}</span>
                 </li>
               ))}
             </ul>
@@ -613,8 +613,8 @@ export default function Home() {
       {/* ─── Dashboard Preview ─── */}
       <section className="relative z-10 mx-auto max-w-5xl px-6 pb-28">
         <div className="text-center mb-14" style={{ animation: "fade-in-up 0.7s ease-out 0.2s both" }}>
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#FB7185" }}>Dashboard Preview</p>
-          <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#E11D48" }}>Dashboard Preview</p>
+          <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>
             See Results at a Glance
           </h2>
           <p className="text-lg max-w-2xl mx-auto" style={{ color: "#64748B" }}>
@@ -624,36 +624,36 @@ export default function Home() {
         </div>
 
         <div className="rounded-2xl overflow-hidden" style={{
-          background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.06)",
-          boxShadow: "0 20px 60px rgba(0,0,0,0.3)",
+          background: "#FAFAFA", border: "1px solid rgba(0,0,0,0.08)",
+          boxShadow: "0 20px 60px rgba(0,0,0,0.08)",
           animation: "fade-in-up 0.7s ease-out 0.35s both",
         }}>
           {/* Mock header */}
-          <div className="flex items-center gap-2 px-5 py-3" style={{ background: "rgba(255,255,255,0.03)", borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
+          <div className="flex items-center gap-2 px-5 py-3" style={{ background: "rgba(0,0,0,0.02)", borderBottom: "1px solid rgba(0,0,0,0.06)" }}>
             <div className="w-3 h-3 rounded-full" style={{ background: "#EF4444" }} />
             <div className="w-3 h-3 rounded-full" style={{ background: "#FBBF24" }} />
             <div className="w-3 h-3 rounded-full" style={{ background: "#22C55E" }} />
-            <span className="ml-3 text-xs" style={{ color: "#64748B" }}>Neurocruit Dashboard</span>
+            <span className="ml-3 text-xs" style={{ color: "#94A3B8" }}>Neurocruit Dashboard</span>
           </div>
 
           <div className="p-6 space-y-4">
             {/* Extracted reqs */}
-            <div className="p-4 rounded-xl" style={{ background: "rgba(124,58,237,0.06)", border: "1px solid rgba(124,58,237,0.1)" }}>
+            <div className="p-4 rounded-xl" style={{ background: "rgba(124,58,237,0.04)", border: "1px solid rgba(124,58,237,0.1)" }}>
               <div className="flex items-center gap-2 mb-3">
-                <SparklesIcon className="w-3.5 h-3.5" style={{ color: "#A78BFA" }} />
-                <span className="text-xs font-semibold text-white">AI-Extracted Requirements</span>
+                <SparklesIcon className="w-3.5 h-3.5" style={{ color: "#7C3AED" }} />
+                <span className="text-xs font-semibold" style={{ color: "#0F172A" }}>AI-Extracted Requirements</span>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {["React", "Node.js", "AWS", "Docker"].map((s) => (
                   <span key={s} className="px-2 py-0.5 rounded text-[11px] font-medium"
-                    style={{ background: "rgba(167,139,250,0.1)", color: "#A78BFA", border: "1px solid rgba(167,139,250,0.15)" }}>{s}</span>
+                    style={{ background: "rgba(124,58,237,0.08)", color: "#7C3AED", border: "1px solid rgba(124,58,237,0.12)" }}>{s}</span>
                 ))}
                 {["JavaScript", "Python"].map((l) => (
                   <span key={l} className="px-2 py-0.5 rounded text-[11px] font-medium"
-                    style={{ background: "rgba(52,211,153,0.1)", color: "#34D399", border: "1px solid rgba(52,211,153,0.15)" }}>{l}</span>
+                    style={{ background: "rgba(5,150,105,0.08)", color: "#059669", border: "1px solid rgba(5,150,105,0.12)" }}>{l}</span>
                 ))}
                 <span className="px-2 py-0.5 rounded text-[11px] font-medium"
-                  style={{ background: "rgba(251,191,36,0.1)", color: "#FBBF24", border: "1px solid rgba(251,191,36,0.15)" }}>5+ yrs</span>
+                  style={{ background: "rgba(217,119,6,0.08)", color: "#D97706", border: "1px solid rgba(217,119,6,0.12)" }}>5+ yrs</span>
               </div>
             </div>
 
@@ -664,46 +664,46 @@ export default function Home() {
               { name: "james_wilson_resume.pdf", title: "Software Developer", score: 71, yrs: 4 },
             ].map((r, i) => (
               <div key={r.name} className="flex items-center gap-4 p-4 rounded-xl"
-                style={{ background: "rgba(255,255,255,0.02)", border: "1px solid rgba(255,255,255,0.04)" }}>
+                style={{ background: "rgba(0,0,0,0.01)", border: "1px solid rgba(0,0,0,0.05)" }}>
                 <div className="w-9 h-9 rounded-lg flex items-center justify-center text-xs font-bold shrink-0"
                   style={{
-                    background: i === 0 ? "rgba(124,58,237,0.15)" : "rgba(255,255,255,0.04)",
-                    color: i === 0 ? "#A78BFA" : "#64748B",
+                    background: i === 0 ? "rgba(124,58,237,0.1)" : "rgba(0,0,0,0.03)",
+                    color: i === 0 ? "#7C3AED" : "#94A3B8",
                   }}>
                   #{i + 1}
                 </div>
                 <div className="flex-1 min-w-0">
                   <div className="flex items-center gap-2">
-                    <FileTextIcon className="w-3.5 h-3.5 shrink-0" style={{ color: "#64748B" }} />
-                    <span className="text-sm font-medium text-white truncate">{r.name}</span>
+                    <FileTextIcon className="w-3.5 h-3.5 shrink-0" style={{ color: "#94A3B8" }} />
+                    <span className="text-sm font-medium truncate" style={{ color: "#0F172A" }}>{r.name}</span>
                   </div>
-                  <span className="text-xs" style={{ color: "#64748B" }}>{r.title} &middot; {r.yrs} yrs</span>
+                  <span className="text-xs" style={{ color: "#94A3B8" }}>{r.title} &middot; {r.yrs} yrs</span>
                 </div>
                 {/* Score ring */}
                 <div className="relative w-11 h-11 shrink-0">
                   <svg className="w-11 h-11 -rotate-90" viewBox="0 0 44 44">
-                    <circle cx="22" cy="22" r="18" fill="none" stroke="rgba(255,255,255,0.05)" strokeWidth="3" />
+                    <circle cx="22" cy="22" r="18" fill="none" stroke="rgba(0,0,0,0.06)" strokeWidth="3" />
                     <circle cx="22" cy="22" r="18" fill="none"
-                      stroke={r.score >= 80 ? "#34D399" : r.score >= 60 ? "#A78BFA" : "#FBBF24"}
+                      stroke={r.score >= 80 ? "#059669" : r.score >= 60 ? "#7C3AED" : "#D97706"}
                       strokeWidth="3"
                       strokeDasharray={`${(r.score / 100) * 113} 113`}
                       strokeLinecap="round" />
                   </svg>
                   <div className="absolute inset-0 flex items-center justify-center">
                     <span className="text-[10px] font-bold"
-                      style={{ color: r.score >= 80 ? "#34D399" : r.score >= 60 ? "#A78BFA" : "#FBBF24" }}>
+                      style={{ color: r.score >= 80 ? "#059669" : r.score >= 60 ? "#7C3AED" : "#D97706" }}>
                       {r.score}%
                     </span>
                   </div>
                 </div>
                 <div className="flex items-center gap-1.5">
-                  <div className="w-7 h-7 rounded-lg flex items-center justify-center cursor-pointer transition-colors duration-200 hover:bg-white/[0.06]"
-                    style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
-                    <FileTextIcon className="w-3.5 h-3.5" style={{ color: "#94A3B8" }} />
+                  <div className="w-7 h-7 rounded-lg flex items-center justify-center cursor-pointer transition-colors duration-200 hover:bg-black/[0.04]"
+                    style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)" }}>
+                    <FileTextIcon className="w-3.5 h-3.5" style={{ color: "#64748B" }} />
                   </div>
-                  <div className="w-7 h-7 rounded-lg flex items-center justify-center cursor-pointer transition-colors duration-200 hover:bg-white/[0.06]"
-                    style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(255,255,255,0.06)" }}>
-                    <DownloadIcon className="w-3.5 h-3.5" style={{ color: "#94A3B8" }} />
+                  <div className="w-7 h-7 rounded-lg flex items-center justify-center cursor-pointer transition-colors duration-200 hover:bg-black/[0.04]"
+                    style={{ background: "rgba(0,0,0,0.02)", border: "1px solid rgba(0,0,0,0.06)" }}>
+                    <DownloadIcon className="w-3.5 h-3.5" style={{ color: "#64748B" }} />
                   </div>
                 </div>
               </div>
@@ -716,26 +716,26 @@ export default function Home() {
       <section className="relative z-10 mx-auto max-w-4xl px-6 pb-28">
         <div className="relative overflow-hidden text-center p-12 md:p-16 rounded-3xl"
           style={{
-            background: "rgba(124,58,237,0.06)",
-            border: "1px solid rgba(124,58,237,0.15)",
-            boxShadow: "0 0 60px rgba(124,58,237,0.08), inset 0 1px 0 rgba(255,255,255,0.03)",
+            background: "rgba(124,58,237,0.04)",
+            border: "1px solid rgba(124,58,237,0.12)",
+            boxShadow: "0 8px 40px rgba(124,58,237,0.06)",
           }}>
-          <div className="absolute inset-0 opacity-30" aria-hidden="true"
-            style={{ background: "radial-gradient(ellipse at center, rgba(124,58,237,0.15) 0%, transparent 60%)" }} />
+          <div className="absolute inset-0 opacity-20" aria-hidden="true"
+            style={{ background: "radial-gradient(ellipse at center, rgba(124,58,237,0.1) 0%, transparent 60%)" }} />
           <div className="relative z-10">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#CA8A04" }}>Get Started Today</p>
-            <h2 className="text-3xl md:text-5xl font-bold text-white mb-5">
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] mb-4" style={{ color: "#D97706" }}>Get Started Today</p>
+            <h2 className="text-3xl md:text-5xl font-bold mb-5" style={{ color: "#0F172A" }}>
               Ready to Transform<br className="hidden md:block" /> Your Hiring?
             </h2>
-            <p className="text-base md:text-lg mb-10 max-w-lg mx-auto" style={{ color: "#94A3B8" }}>
+            <p className="text-base md:text-lg mb-10 max-w-lg mx-auto" style={{ color: "#64748B" }}>
               Join thousands of students and recruiters already using Neurocruit
               to make smarter, faster hiring decisions.
             </p>
             <Link href="/signup"
-              className="group inline-flex items-center gap-2.5 px-10 py-4.5 rounded-2xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_70px_rgba(124,58,237,0.6)] hover:-translate-y-0.5"
+              className="group inline-flex items-center gap-2.5 px-10 py-4.5 rounded-2xl text-base font-semibold text-white cursor-pointer transition-all duration-300 hover:shadow-[0_0_50px_rgba(124,58,237,0.4)] hover:-translate-y-0.5"
               style={{
                 background: "linear-gradient(135deg, #7C3AED, #6D28D9)",
-                boxShadow: "0 0 40px rgba(124,58,237,0.4), 0 4px 20px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.1)",
+                boxShadow: "0 4px 24px rgba(124,58,237,0.3)",
               }}>
               Create Free Account
               <ArrowRightIcon className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -745,15 +745,15 @@ export default function Home() {
       </section>
 
       {/* ─── Footer ─── */}
-      <footer className="relative z-10 py-10 px-6" style={{ borderTop: "1px solid rgba(255,255,255,0.05)" }}>
+      <footer className="relative z-10 py-10 px-6" style={{ borderTop: "1px solid rgba(0,0,0,0.06)" }}>
         <div className="mx-auto max-w-6xl flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2.5">
             <Image src="/neurocruit-logo.svg" alt="Neurocruit" width={16} height={16} className="rounded-sm" />
-            <span className="text-sm font-semibold text-white">
-              Neuro<span style={{ color: "#A78BFA" }}>cruit</span>
+            <span className="text-sm font-semibold" style={{ color: "#0F172A" }}>
+              Neuro<span style={{ color: "#7C3AED" }}>cruit</span>
             </span>
           </div>
-          <p className="text-xs" style={{ color: "#475569" }}>
+          <p className="text-xs" style={{ color: "#94A3B8" }}>
             &copy; {new Date().getFullYear()} Neurocruit. All rights reserved.
           </p>
         </div>

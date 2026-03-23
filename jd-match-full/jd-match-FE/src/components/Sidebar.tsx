@@ -47,7 +47,7 @@ const navItems = [
 export default function Sidebar({ current }: { current: string }) {
   return (
     <aside className="h-screen w-[72px] flex flex-col items-center py-5 shrink-0"
-      style={{ background: "#0F1420", borderRight: "1px solid rgba(99,102,241,0.1)" }}>
+      style={{ background: "#FAFAFA", borderRight: "1px solid rgba(0,0,0,0.06)" }}>
 
       {/* Logo */}
       <Link href="/" className="mb-8 cursor-pointer" title="Neurocruit Home">
@@ -62,15 +62,15 @@ export default function Sidebar({ current }: { current: string }) {
             <Link key={item.name} href={item.href}
               className="relative flex flex-col items-center justify-center w-12 h-12 rounded-xl cursor-pointer group"
               style={{
-                background: isActive ? "rgba(99,102,241,0.15)" : "transparent",
+                background: isActive ? "rgba(99,102,241,0.08)" : "transparent",
                 transition: "background 200ms",
               }}
               title={item.name}>
               {isActive && (
                 <div className="absolute left-0 top-2 bottom-2 w-[3px] rounded-r-full" style={{ background: "#6366F1" }} />
               )}
-              <item.icon className="w-5 h-5" style={{ color: isActive ? "#818CF8" : "#64748B", transition: "color 200ms" }} />
-              <span className="text-[10px] mt-1 font-medium" style={{ color: isActive ? "#818CF8" : "#64748B" }}>
+              <item.icon className="w-5 h-5" style={{ color: isActive ? "#6366F1" : "#94A3B8", transition: "color 200ms" }} />
+              <span className="text-[10px] mt-1 font-medium" style={{ color: isActive ? "#6366F1" : "#94A3B8" }}>
                 {item.name}
               </span>
             </Link>
@@ -81,8 +81,8 @@ export default function Sidebar({ current }: { current: string }) {
       {/* Logout */}
       <Link href="/login" className="flex flex-col items-center justify-center w-12 h-12 rounded-xl cursor-pointer mb-2"
         style={{ transition: "background 200ms" }} title="Sign Out">
-        <LogOutIcon className="w-5 h-5" style={{ color: "#64748B" }} />
-        <span className="text-[10px] mt-1 font-medium" style={{ color: "#64748B" }}>Logout</span>
+        <LogOutIcon className="w-5 h-5" style={{ color: "#94A3B8" }} />
+        <span className="text-[10px] mt-1 font-medium" style={{ color: "#94A3B8" }}>Logout</span>
       </Link>
     </aside>
   );

@@ -17,3 +17,6 @@ next-env.d.ts
 .yarn/*
 __MACOSX/
 ._*
+
+.vercel
+.env*.local
